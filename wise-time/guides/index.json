@@ -1,6 +1,18 @@
 {
   "guides": [
     {
+      "slug": "the-first-ai-project-worth-doing-in-a-small-business",
+      "title": "The First AI Project Worth Doing in a Small Business",
+      "description": "How to pick, scope, test and judge a first AI project that is small, safe, measurable and worth keeping.",
+      "date": "2026-12-06",
+      "tags": [
+        "ai",
+        "small business",
+        "operations",
+        "pilot projects"
+      ]
+    },
+    {
       "slug": "is-your-company-ready-for-ai-five-plain-questions-to-answer",
       "title": "Is Your Company Ready for AI? Five Plain Questions to Answer First",
       "description": "Five plain questions, with checks you can run this week, to find out if your organization is ready for AI before you spend money on it.",
