@@ -1,6 +1,18 @@
 {
   "guides": [
     {
+      "slug": "what-to-automate-first-picking-the-digital-tasks-that-are",
+      "title": "What to automate first: picking the Digital tasks that are safe to hand to software",
+      "description": "A practical method for choosing which routine tasks to automate first, with safety checks, a scoring method, pilot steps and warning signs.",
+      "date": "2026-12-06",
+      "tags": [
+        "automation",
+        "operations",
+        "ai",
+        "process improvement"
+      ]
+    },
+    {
       "slug": "which-of-your-teams-tasks-are-digital-judgment-or",
       "title": "Which of your team's tasks are Digital, Judgment or Contributor work: a plain way to sort them",
       "description": "A step-by-step way to sort your team's tasks into Digital, Judgment and Contributor work, with checks to run before you change anything.",
