@@ -1,6 +1,18 @@
 {
   "guides": [
     {
+      "slug": "ai-co-pilots-for-judgment-work-where-a-person-still-makes",
+      "title": "AI co-pilots for Judgment work: where a person still makes the call",
+      "description": "A practical guide to using AI co-pilots on judgment-heavy work while keeping a named person responsible for the decision.",
+      "date": "2026-12-13",
+      "tags": [
+        "ai co-pilots",
+        "judgment work",
+        "operations",
+        "decision-making"
+      ]
+    },
+    {
       "slug": "what-to-automate-first-picking-the-digital-tasks-that-are",
       "title": "What to automate first: picking the Digital tasks that are safe to hand to software",
       "description": "A practical method for choosing which routine tasks to automate first, with safety checks, a scoring method, pilot steps and warning signs.",
