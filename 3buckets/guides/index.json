@@ -1,6 +1,18 @@
 {
   "guides": [
     {
+      "slug": "protecting-contributor-work-the-parts-of-a-job-that-should",
+      "title": "Protecting Contributor work: the parts of a job that should stay human",
+      "description": "A practical guide to finding, defending and reviewing the human work in your organization so automation doesn't quietly hollow it out.",
+      "date": "2026-12-21",
+      "tags": [
+        "contributor work",
+        "automation",
+        "job design",
+        "operations"
+      ]
+    },
+    {
       "slug": "ai-co-pilots-for-judgment-work-where-a-person-still-makes",
       "title": "AI co-pilots for Judgment work: where a person still makes the call",
       "description": "A practical guide to using AI co-pilots on judgment-heavy work while keeping a named person responsible for the decision.",
